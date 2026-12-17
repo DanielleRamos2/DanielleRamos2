@@ -33,6 +33,6 @@ for i,(k,v) in enumerate([('Estudo','Ciência da Computação na UNIP, conclusã
     s+=t(30,38+i*30,k,15,PINK,extra='font-weight="700"')+t(150,38+i*30,v)
 save('sobre',210,s)
 
-for nome,titulo,l1,l2 in [('queimadas','Ordenador de queimadas','Queimadas em MT, 2023 e 2024.','APS do 4º semestre · Python'),('notebook','IA descomplicada','Guia de estudos sobre IA','feito com NotebookLM.'),('idverde','GreendID','Projeto acadêmico (APS)','do 6º semestre · HTML')]:
-    c=f'<rect x="3" y="1" width="274" height="118" rx="14" fill="{CARD}" stroke="{PINK}" stroke-opacity=".35"/>'+t(20,38,titulo,18,SOFT,extra='font-weight="700"')+t(20,70,l1,13,MUTE)+t(20,92,l2,13,MUTE)
-    Path(f'assets/p-{nome}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 120" width="280">{c}</svg>',encoding='utf-8')
+for nome,titulo,l1,l2 in [('queimadas','Ordenador de queimadas','Queimadas em MT, 2023 e 2024.','APS do 4º semestre · Python'),('notebook','IA descomplicada','Guia de estudos sobre IA','feito com NotebookLM.'),('idverde','GreendID','Projeto acadêmico (APS)','do 6º semestre · HTML'),('bloom','BLOOM Personal Automation Studio','Aplicativo desktop em Python para centralizar','ferramentas e automatizar tarefas · n8n e Google')]:
+    c=f'<rect x="3" y="1" width="414" height="118" rx="14" fill="{CARD}" stroke="{PINK}" stroke-opacity=".35"/>'+t(20,38,titulo,18,SOFT,extra='font-weight="700"')+t(20,70,l1,13,MUTE)+t(20,92,l2,13,MUTE)
+    Path(f'assets/p-{nome}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420">{c}</svg>',encoding='utf-8')
